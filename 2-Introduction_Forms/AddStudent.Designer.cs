@@ -1,6 +1,6 @@
 ﻿namespace Day01
 {
-    partial class f_AddStudent
+    partial class AddStudent
     {
         /// <summary>
         /// Required designer variable.

@@ -1,5 +1,6 @@
-using Microsoft.Data.SqlClient;
 using System.Data;
+using System.Drawing.Drawing2D;
+using Microsoft.Data.SqlClient;
 
 namespace Day01
 {
@@ -53,9 +54,13 @@ namespace Day01
             db.closeConnection();
         }
 
-        private void bt_cancel_Click(object sender, EventArgs e)
+        private void panel1_Paint(object sender, PaintEventArgs e)
         {
-            Application.Exit();
+
         }
     }
+
+
+
+
 }

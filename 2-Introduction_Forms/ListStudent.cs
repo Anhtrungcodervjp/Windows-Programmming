@@ -11,9 +11,9 @@ using Microsoft.Data.SqlClient;
 
 namespace Day01
 {
-    public partial class f_ListStudent : Form
+    public partial class ListStudent : Form
     {
-        public f_ListStudent()
+        public ListStudent()
         {
             InitializeComponent();
         }

@@ -1,6 +1,6 @@
 ﻿namespace Day01
 {
-    partial class f_ListStudent
+    partial class ListStudent
     {
         private System.ComponentModel.IContainer components = null;
 
