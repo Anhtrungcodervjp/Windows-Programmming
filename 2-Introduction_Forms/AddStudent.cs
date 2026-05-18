@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Day01
 {
-    public partial class f_AddStudent : Form
+    public partial class AddStudent : Form
     {
-        public f_AddStudent()
+        public AddStudent()
         {
             InitializeComponent();
         }

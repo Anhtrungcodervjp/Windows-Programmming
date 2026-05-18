@@ -51,4 +51,86 @@ public class Student
         catch { return false; }
         finally { db.closeConnection(); }
     }
+
+    public bool EditStudent()
+    {
+        try
+        {
+            db.openConnection();
+
+            string query =
+                "UPDATE Student SET " +
+                "Fname=@fname, " +
+                "Lname=@lname, " +
+                "Dob=@dob, " +
+                "Gder=@gder, " +
+                "Phone=@phone, " +
+                "Address=@addr, " +
+                "Htown=@htown, " +
+                "Email=@email " +
+                "WHERE MSSV=@mssv";
+
+            SqlCommand cmd =
+                new SqlCommand(query, db.conn);
+
+            cmd.Parameters.AddWithValue("@mssv", MSSV);
+            cmd.Parameters.AddWithValue("@fname", Fname);
+            cmd.Parameters.AddWithValue("@lname", Lname);
+            cmd.Parameters.AddWithValue("@dob", Dob);
+            cmd.Parameters.AddWithValue("@gder", Gender);
+            cmd.Parameters.AddWithValue("@phone", Phone);
+            cmd.Parameters.AddWithValue("@addr", Address);
+            cmd.Parameters.AddWithValue("@htown", Hometown);
+            cmd.Parameters.AddWithValue("@email", Email);
+
+            return cmd.ExecuteNonQuery() > 0;
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(ex.Message);
+
+            return false;
+        }
+        finally
+        {
+            db.closeConnection();
+        }
+    }
+
+    public static bool DeleteStudent(int mssv)
+    {
+        MY_DB db = new MY_DB();
+        try
+        {
+            db.openConnection();
+            string query = "DELETE FROM Student WHERE MSSV=@mssv";
+            SqlCommand cmd = new SqlCommand(query, db.conn);
+            cmd.Parameters.AddWithValue("@mssv", mssv);
+            return cmd.ExecuteNonQuery() > 0;
+        }
+        catch { return false; }
+        finally { db.closeConnection(); }
+    }
+
+    public static DataTable GetStudents()
+{
+    MY_DB db = new MY_DB();
+
+    SqlCommand cmd =
+        new SqlCommand("SELECT * FROM Student", db.conn);
+
+    SqlDataAdapter adapter =
+        new SqlDataAdapter(cmd);
+
+    DataTable table = new DataTable();
+
+    adapter.Fill(table);
+
+    return table;
+}
+
+    public Student()
+    {
+
+    }
 }

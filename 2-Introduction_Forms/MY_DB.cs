@@ -4,7 +4,7 @@ class MY_DB
 {
     // Khai báo kết nối
     SqlConnection con = new SqlConnection(
-        @"Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=myDB;Integrated Security=True"
+        @"Data Source=DESKTOP-1L2CJDT\MSSQLSERVER01;Initial Catalog=myDB;Integrated Security=True;TrustServerCertificate=True"
     );
 
     // Lấy connection
