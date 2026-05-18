@@ -34,128 +34,133 @@
             lb_password = new Label();
             tb_username = new TextBox();
             tb_password = new TextBox();
-            bt_cancel = new Button();
             bt_login = new Button();
             pictureBox1 = new PictureBox();
             panel1 = new Panel();
+            pictureBox2 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // lb_accountlogin
             // 
             lb_accountlogin.AutoSize = true;
-            lb_accountlogin.Font = new Font("Century Gothic", 26.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lb_accountlogin.ForeColor = Color.Black;
-            lb_accountlogin.Location = new Point(122, 28);
+            lb_accountlogin.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
+            lb_accountlogin.ForeColor = Color.FromArgb(30, 30, 30);
+            lb_accountlogin.Location = new Point(50, 38);
             lb_accountlogin.Name = "lb_accountlogin";
-            lb_accountlogin.Size = new Size(267, 42);
+            lb_accountlogin.Size = new Size(236, 45);
             lb_accountlogin.TabIndex = 0;
             lb_accountlogin.Text = "Account Login";
-            lb_accountlogin.Click += label1_Click;
             // 
             // lb_username
             // 
             lb_username.AutoSize = true;
-            lb_username.Font = new Font("Segoe UI", 16.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lb_username.Font = new Font("Segoe UI", 12F);
             lb_username.ForeColor = Color.Black;
-            lb_username.Location = new Point(21, 87);
+            lb_username.Location = new Point(45, 96);
             lb_username.Name = "lb_username";
-            lb_username.Size = new Size(116, 30);
+            lb_username.Size = new Size(81, 21);
             lb_username.TabIndex = 1;
-            lb_username.Text = "Username:";
+            lb_username.Text = "Username";
             // 
             // lb_password
             // 
             lb_password.AutoSize = true;
-            lb_password.Font = new Font("Segoe UI", 16.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lb_password.Font = new Font("Segoe UI", 12F);
             lb_password.ForeColor = Color.Black;
-            lb_password.Location = new Point(29, 131);
+            lb_password.Location = new Point(50, 150);
             lb_password.Name = "lb_password";
-            lb_password.Size = new Size(108, 30);
+            lb_password.Size = new Size(76, 21);
             lb_password.TabIndex = 2;
-            lb_password.Text = "Password:";
-            lb_password.Click += label1_Click_1;
+            lb_password.Text = "Password";
             // 
             // tb_username
             // 
-            tb_username.Location = new Point(153, 96);
-            tb_username.Margin = new Padding(3, 2, 3, 2);
+            tb_username.BorderStyle = BorderStyle.FixedSingle;
+            tb_username.Font = new Font("Segoe UI", 12F);
+            tb_username.Location = new Point(50, 120);
             tb_username.Name = "tb_username";
-            tb_username.Size = new Size(211, 23);
+            tb_username.Size = new Size(233, 29);
             tb_username.TabIndex = 3;
             // 
             // tb_password
             // 
-            tb_password.Location = new Point(153, 138);
-            tb_password.Margin = new Padding(3, 2, 3, 2);
+            tb_password.BorderStyle = BorderStyle.FixedSingle;
+            tb_password.Font = new Font("Segoe UI", 12F);
+            tb_password.Location = new Point(50, 175);
             tb_password.Name = "tb_password";
-            tb_password.Size = new Size(200, 23);
+            tb_password.Size = new Size(233, 29);
             tb_password.TabIndex = 4;
-            // 
-            // bt_cancel
-            // 
-            bt_cancel.Location = new Point(0, 0);
-            bt_cancel.Name = "bt_cancel";
-            bt_cancel.Size = new Size(75, 23);
-            bt_cancel.TabIndex = 9;
+            tb_password.UseSystemPasswordChar = true;
             // 
             // bt_login
             // 
-            bt_login.BackColor = Color.ForestGreen;
-            bt_login.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            bt_login.BackColor = Color.FromArgb(33, 150, 243);
+            bt_login.FlatAppearance.BorderSize = 0;
+            bt_login.FlatStyle = FlatStyle.Flat;
+            bt_login.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
             bt_login.ForeColor = Color.White;
-            bt_login.Location = new Point(167, 165);
-            bt_login.Margin = new Padding(3, 2, 3, 2);
+            bt_login.Location = new Point(85, 223);
             bt_login.Name = "bt_login";
-            bt_login.Size = new Size(162, 52);
-            bt_login.TabIndex = 7;
-            bt_login.Text = "Login";
+            bt_login.Size = new Size(156, 31);
+            bt_login.TabIndex = 5;
+            bt_login.Text = "LOGIN";
             bt_login.UseVisualStyleBackColor = false;
             bt_login.Click += bt_login_Click;
             // 
             // pictureBox1
             // 
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(0, 1);
+            pictureBox1.Location = new Point(0, 0);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(884, 463);
+            pictureBox1.Size = new Size(558, 500);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox1.TabIndex = 8;
+            pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             // 
             // panel1
             // 
-            panel1.BackColor = Color.White;
+            panel1.BackColor = Color.FromArgb(235, 255, 255, 255);
             panel1.Controls.Add(lb_accountlogin);
-            panel1.Controls.Add(tb_username);
-            panel1.Controls.Add(bt_login);
-            panel1.Controls.Add(tb_password);
             panel1.Controls.Add(lb_username);
             panel1.Controls.Add(lb_password);
-            panel1.Location = new Point(216, 91);
+            panel1.Controls.Add(tb_username);
+            panel1.Controls.Add(tb_password);
+            panel1.Controls.Add(bt_login);
+            panel1.Location = new Point(571, 135);
             panel1.Name = "panel1";
-            panel1.Size = new Size(504, 268);
-            panel1.TabIndex = 10;
-            panel1.Paint += panel1_Paint;
+            panel1.Size = new Size(317, 300);
+            panel1.TabIndex = 1;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(647, 12);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(176, 117);
+            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox2.TabIndex = 2;
+            pictureBox2.TabStop = false;
             // 
             // Login
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.ButtonFace;
-            ClientSize = new Size(880, 453);
+            ClientSize = new Size(927, 500);
+            Controls.Add(pictureBox2);
             Controls.Add(panel1);
             Controls.Add(pictureBox1);
-            Controls.Add(bt_cancel);
-            Margin = new Padding(3, 2, 3, 2);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
             Name = "Login";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Form1";
-            Load += Form1_Load;
+            Text = "Login";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
         }
 
@@ -170,5 +175,6 @@
         private Button bt_login;
         private PictureBox pictureBox1;
         private Panel panel1;
+        private PictureBox pictureBox2;
     }
 }
